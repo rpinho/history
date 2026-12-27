@@ -1,0 +1,31 @@
+![rpinho/history: Open-Science Historical, Archival & Cipher Audits](assets/social_preview.png)
+
+# history
+
+**Open-science hub for historical, archival, maritime, and cipher audits.**
+
+This repository indexes three Zenodo-archived historical open-science studies plus a cross-link to our reproducible historical cipher benchmark (`cipher-bench`).
+
+All existing standalone repositories remain live at their original URLs so published links and Zenodo DOIs stay intact. Going forward, new historical and archival audits will be added as subfolders inside this hub.
+
+**Author:** Ricardo Pinho ([ORCID 0009-0006-2744-2599](https://orcid.org/0009-0006-2744-2599)) · **X:** [`@rpinho_sci`](https://x.com/rpinho_sci) · **License:** [CC-BY-4.0](LICENSE)
+
+Sister hubs: [biology](https://github.com/rpinho/biology) · [math](https://github.com/rpinho/math) · [physics](https://github.com/rpinho/physics) · [space](https://github.com/rpinho/space) · [earth](https://github.com/rpinho/earth) · [science](https://github.com/rpinho/science) · [aliens](https://github.com/rpinho/aliens)
+
+## Indexed Historical Studies (3 Zenodo-Protected Releases)
+
+| Study | Summary | Zenodo DOI | Repository |
+|---|---|---|---|
+| **Goryeosa Solar Eclipse Audit** | Open audit of which solar eclipses recorded in the *Goryeosa* (高麗史) could not have been seen from Kaesong, using DE441 ephemerides, Delta-T bands, controls, and a blind AI referee. | [`10.5281/zenodo.25245090`](https://doi.org/10.5281/zenodo.25245090) | [`goryeosa-eclipse-audit-2026`](https://github.com/rpinho/goryeosa-eclipse-audit-2026) |
+| **London Bills of Mortality (1647-1845)** | Pre-registered change-point test measuring when each major cause of death in the London Bills of Mortality began to decline relative to its credited medical intervention. | [`10.5281/zenodo.25129011`](https://doi.org/10.5281/zenodo.25129011) | [`london-bills-mortality-2026`](https://github.com/rpinho/london-bills-mortality-2026) |
+| **WWI Ship-Loss Bearings Audit** | Pre-registered test checking whether WWI ship-loss bearings were recorded as magnetic or true against 316 charted wrecks (UKHO/EMODnet, IGRF-14). | [`10.5281/zenodo.25127803`](https://doi.org/10.5281/zenodo.25127803) | [`wwi-loss-bearings-2026`](https://github.com/rpinho/wwi-loss-bearings-2026) |
+
+## Cross-Linked Historical Benchmarks
+
+| Benchmark | Summary | Zenodo DOI | Repository |
+|---|---|---|---|
+| **Cipher Bench** | 2.16-billion-check reproducible forensic audit of four unsolved historical ciphers: Kryptos K4, Voynich Manuscript, Elgar's Dorabella Cipher, and the Beale Ciphers (B1/B2/B3). | [`10.5281/zenodo.25261990`](https://doi.org/10.5281/zenodo.25261990) | [`cipher-bench`](https://github.com/rpinho/cipher-bench) |
+
+## Verification & AI Disclosure
+
+These are unrefereed open-science studies directed by Ricardo Pinho and executed with AI research agents, using pre-registered protocols, null controls, and independent cross-model blind AI referee audits where noted in each repository. They are not peer-reviewed journal articles.
