@@ -1,0 +1,910 @@
+{
+  "corpus_summary": {
+    "disputed_words": 545,
+    "disputed_lines": 56,
+    "moore_poems": 31,
+    "moore_words": 21258,
+    "livingston_poems": 32,
+    "livingston_words": 6398,
+    "impostor_poems": 26,
+    "impostor_words": 11844
+  },
+  "method1_deltas": {
+    "mfw_100": {
+      "burrows_lopo_acc": 0.8095238095238095,
+      "burrows_lopo_auc": 0.9717741935483871,
+      "burrows_cm": [
+        [
+          19,
+          12
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "cosine_lopo_acc": 0.8888888888888888,
+      "cosine_lopo_auc": 0.9334677419354839,
+      "cosine_cm": [
+        [
+          29,
+          2
+        ],
+        [
+          5,
+          27
+        ]
+      ],
+      "disputed_burrows_moore": 0.8059,
+      "disputed_burrows_livingston": 0.6844,
+      "disputed_burrows_winner": "livingston",
+      "disputed_cosine_moore": 1.1857,
+      "disputed_cosine_livingston": 0.8143,
+      "disputed_cosine_margin_liv_adv": 0.3714,
+      "disputed_cosine_winner": "livingston",
+      "disputed_pooled_cosine_moore": 0.925,
+      "disputed_pooled_cosine_livingston": 0.8251,
+      "disputed_pooled_cosine_winner": "livingston"
+    },
+    "mfw_200": {
+      "burrows_lopo_acc": 0.746031746031746,
+      "burrows_lopo_auc": 0.9788306451612904,
+      "burrows_cm": [
+        [
+          15,
+          16
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "cosine_lopo_acc": 0.8571428571428571,
+      "cosine_lopo_auc": 0.9657258064516129,
+      "cosine_cm": [
+        [
+          29,
+          2
+        ],
+        [
+          7,
+          25
+        ]
+      ],
+      "disputed_burrows_moore": 0.6878,
+      "disputed_burrows_livingston": 0.542,
+      "disputed_burrows_winner": "livingston",
+      "disputed_cosine_moore": 1.2287,
+      "disputed_cosine_livingston": 0.7713,
+      "disputed_cosine_margin_liv_adv": 0.4574,
+      "disputed_cosine_winner": "livingston",
+      "disputed_pooled_cosine_moore": 1.0159,
+      "disputed_pooled_cosine_livingston": 0.7584,
+      "disputed_pooled_cosine_winner": "livingston"
+    },
+    "mfw_300": {
+      "burrows_lopo_acc": 0.6507936507936508,
+      "burrows_lopo_auc": 0.9808467741935484,
+      "burrows_cm": [
+        [
+          9,
+          22
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "cosine_lopo_acc": 0.8888888888888888,
+      "cosine_lopo_auc": 0.9737903225806452,
+      "cosine_cm": [
+        [
+          29,
+          2
+        ],
+        [
+          5,
+          27
+        ]
+      ],
+      "disputed_burrows_moore": 0.6592,
+      "disputed_burrows_livingston": 0.5294,
+      "disputed_burrows_winner": "livingston",
+      "disputed_cosine_moore": 1.1554,
+      "disputed_cosine_livingston": 0.8446,
+      "disputed_cosine_margin_liv_adv": 0.3108,
+      "disputed_cosine_winner": "livingston",
+      "disputed_pooled_cosine_moore": 0.9944,
+      "disputed_pooled_cosine_livingston": 0.8407,
+      "disputed_pooled_cosine_winner": "livingston"
+    },
+    "mfw_500": {
+      "burrows_lopo_acc": 0.5079365079365079,
+      "burrows_lopo_auc": 0.9808467741935484,
+      "burrows_cm": [
+        [
+          0,
+          31
+        ],
+        [
+          0,
+          32
+        ]
+      ],
+      "cosine_lopo_acc": 0.9523809523809523,
+      "cosine_lopo_auc": 0.9838709677419355,
+      "cosine_cm": [
+        [
+          30,
+          1
+        ],
+        [
+          2,
+          30
+        ]
+      ],
+      "disputed_burrows_moore": 0.5875,
+      "disputed_burrows_livingston": 0.4415,
+      "disputed_burrows_winner": "livingston",
+      "disputed_cosine_moore": 1.1925,
+      "disputed_cosine_livingston": 0.8075,
+      "disputed_cosine_margin_liv_adv": 0.385,
+      "disputed_cosine_winner": "livingston",
+      "disputed_pooled_cosine_moore": 1.0338,
+      "disputed_pooled_cosine_livingston": 0.823,
+      "disputed_pooled_cosine_winner": "livingston"
+    }
+  },
+  "method2_char_ngrams": {
+    "svm_lopo_acc": 0.9682539682539683,
+    "svm_lopo_auc": 0.9969758064516129,
+    "svm_cm": [
+      [
+        29,
+        2
+      ],
+      [
+        0,
+        32
+      ]
+    ],
+    "lr_lopo_acc": 0.9682539682539683,
+    "lr_lopo_auc": 0.9929435483870969,
+    "lr_cm": [
+      [
+        29,
+        2
+      ],
+      [
+        0,
+        32
+      ]
+    ],
+    "disputed_svm_decision": 0.2015,
+    "disputed_svm_prob_livingston": 0.7189,
+    "disputed_lr_prob_livingston": 0.5639,
+    "disputed_winner": "livingston",
+    "length_matched_545w_svm_prob_livingston": 0.7302,
+    "length_matched_545w_lr_prob_livingston": 0.5619
+  },
+  "method3_mosteller_wallace": {
+    "nb_lopo_acc": 0.8095238095238095,
+    "nb_lopo_auc": 0.9284274193548387,
+    "nb_cm": [
+      [
+        30,
+        1
+      ],
+      [
+        11,
+        21
+      ]
+    ],
+    "disputed_total_llr_liv_vs_moore": 15.9068,
+    "disputed_bayes_factor_liv_over_moore": 8095133.73,
+    "disputed_posterior_prob_livingston": 1.0,
+    "poem_balanced_fw_lr_lopo_acc": 0.8253968253968254,
+    "poem_balanced_fw_lr_lopo_auc": 0.8407258064516128,
+    "poem_balanced_fw_lr_disputed_prob_livingston": 0.8974,
+    "disputed_winner": "livingston",
+    "top_15_function_word_drivers": [
+      {
+        "word": "the",
+        "count_1823": 34,
+        "rate_1823_per_1k": 62.39,
+        "rate_moore_per_1k": 46.28,
+        "rate_livingston_per_1k": 64.95,
+        "log_odds_per_occ": 0.3303,
+        "total_llr_contrib": 11.2307
+      },
+      {
+        "word": "his",
+        "count_1823": 21,
+        "rate_1823_per_1k": 38.53,
+        "rate_moore_per_1k": 6.11,
+        "rate_livingston_per_1k": 8.97,
+        "log_odds_per_occ": 0.3787,
+        "total_llr_contrib": 7.9518
+      },
+      {
+        "word": "a",
+        "count_1823": 28,
+        "rate_1823_per_1k": 51.38,
+        "rate_moore_per_1k": 16.13,
+        "rate_livingston_per_1k": 20.41,
+        "log_odds_per_occ": 0.2284,
+        "total_llr_contrib": 6.3952
+      },
+      {
+        "word": "like",
+        "count_1823": 8,
+        "rate_1823_per_1k": 14.68,
+        "rate_moore_per_1k": 3.15,
+        "rate_livingston_per_1k": 1.39,
+        "log_odds_per_occ": -0.7798,
+        "total_llr_contrib": -6.2386
+      },
+      {
+        "word": "were",
+        "count_1823": 4,
+        "rate_1823_per_1k": 7.34,
+        "rate_moore_per_1k": 2.49,
+        "rate_livingston_per_1k": 0.77,
+        "log_odds_per_occ": -1.0939,
+        "total_llr_contrib": -4.3757
+      },
+      {
+        "word": "to",
+        "count_1823": 16,
+        "rate_1823_per_1k": 29.36,
+        "rate_moore_per_1k": 28.5,
+        "rate_livingston_per_1k": 22.27,
+        "log_odds_per_occ": -0.2534,
+        "total_llr_contrib": -4.0547
+      },
+      {
+        "word": "was",
+        "count_1823": 8,
+        "rate_1823_per_1k": 14.68,
+        "rate_moore_per_1k": 3.1,
+        "rate_livingston_per_1k": 4.79,
+        "log_odds_per_occ": 0.4338,
+        "total_llr_contrib": 3.4703
+      },
+      {
+        "word": "they",
+        "count_1823": 5,
+        "rate_1823_per_1k": 9.17,
+        "rate_moore_per_1k": 5.17,
+        "rate_livingston_per_1k": 2.94,
+        "log_odds_per_occ": -0.5536,
+        "total_llr_contrib": -2.768
+      },
+      {
+        "word": "up",
+        "count_1823": 4,
+        "rate_1823_per_1k": 7.34,
+        "rate_moore_per_1k": 0.52,
+        "rate_livingston_per_1k": 0.93,
+        "log_odds_per_occ": 0.6105,
+        "total_llr_contrib": 2.4418
+      },
+      {
+        "word": "and",
+        "count_1823": 28,
+        "rate_1823_per_1k": 51.38,
+        "rate_moore_per_1k": 36.59,
+        "rate_livingston_per_1k": 40.2,
+        "log_odds_per_occ": 0.0862,
+        "total_llr_contrib": 2.4147
+      },
+      {
+        "word": "ere",
+        "count_1823": 1,
+        "rate_1823_per_1k": 1.83,
+        "rate_moore_per_1k": 0.8,
+        "rate_livingston_per_1k": 0.0,
+        "log_odds_per_occ": -2.3743,
+        "total_llr_contrib": -2.3743
+      },
+      {
+        "word": "down",
+        "count_1823": 2,
+        "rate_1823_per_1k": 3.67,
+        "rate_moore_per_1k": 0.33,
+        "rate_livingston_per_1k": 1.08,
+        "log_odds_per_occ": 1.181,
+        "total_llr_contrib": 2.362
+      },
+      {
+        "word": "on",
+        "count_1823": 7,
+        "rate_1823_per_1k": 12.84,
+        "rate_moore_per_1k": 4.7,
+        "rate_livingston_per_1k": 6.34,
+        "log_odds_per_occ": 0.2965,
+        "total_llr_contrib": 2.0758
+      },
+      {
+        "word": "that",
+        "count_1823": 2,
+        "rate_1823_per_1k": 3.67,
+        "rate_moore_per_1k": 13.22,
+        "rate_livingston_per_1k": 4.95,
+        "log_odds_per_occ": -0.9779,
+        "total_llr_contrib": -1.9558
+      },
+      {
+        "word": "all",
+        "count_1823": 9,
+        "rate_1823_per_1k": 16.51,
+        "rate_moore_per_1k": 7.34,
+        "rate_livingston_per_1k": 8.81,
+        "log_odds_per_occ": 0.1797,
+        "total_llr_contrib": 1.6176
+      }
+    ],
+    "top_livingston_markers_in_1823": [
+      {
+        "word": "the",
+        "count_1823": 34,
+        "rate_1823_per_1k": 62.39,
+        "rate_moore_per_1k": 46.28,
+        "rate_livingston_per_1k": 64.95,
+        "log_odds_per_occ": 0.3303,
+        "total_llr_contrib": 11.2307
+      },
+      {
+        "word": "his",
+        "count_1823": 21,
+        "rate_1823_per_1k": 38.53,
+        "rate_moore_per_1k": 6.11,
+        "rate_livingston_per_1k": 8.97,
+        "log_odds_per_occ": 0.3787,
+        "total_llr_contrib": 7.9518
+      },
+      {
+        "word": "a",
+        "count_1823": 28,
+        "rate_1823_per_1k": 51.38,
+        "rate_moore_per_1k": 16.13,
+        "rate_livingston_per_1k": 20.41,
+        "log_odds_per_occ": 0.2284,
+        "total_llr_contrib": 6.3952
+      },
+      {
+        "word": "was",
+        "count_1823": 8,
+        "rate_1823_per_1k": 14.68,
+        "rate_moore_per_1k": 3.1,
+        "rate_livingston_per_1k": 4.79,
+        "log_odds_per_occ": 0.4338,
+        "total_llr_contrib": 3.4703
+      },
+      {
+        "word": "up",
+        "count_1823": 4,
+        "rate_1823_per_1k": 7.34,
+        "rate_moore_per_1k": 0.52,
+        "rate_livingston_per_1k": 0.93,
+        "log_odds_per_occ": 0.6105,
+        "total_llr_contrib": 2.4418
+      },
+      {
+        "word": "and",
+        "count_1823": 28,
+        "rate_1823_per_1k": 51.38,
+        "rate_moore_per_1k": 36.59,
+        "rate_livingston_per_1k": 40.2,
+        "log_odds_per_occ": 0.0862,
+        "total_llr_contrib": 2.4147
+      },
+      {
+        "word": "down",
+        "count_1823": 2,
+        "rate_1823_per_1k": 3.67,
+        "rate_moore_per_1k": 0.33,
+        "rate_livingston_per_1k": 1.08,
+        "log_odds_per_occ": 1.181,
+        "total_llr_contrib": 2.362
+      },
+      {
+        "word": "on",
+        "count_1823": 7,
+        "rate_1823_per_1k": 12.84,
+        "rate_moore_per_1k": 4.7,
+        "rate_livingston_per_1k": 6.34,
+        "log_odds_per_occ": 0.2965,
+        "total_llr_contrib": 2.0758
+      },
+      {
+        "word": "all",
+        "count_1823": 9,
+        "rate_1823_per_1k": 16.51,
+        "rate_moore_per_1k": 7.34,
+        "rate_livingston_per_1k": 8.81,
+        "log_odds_per_occ": 0.1797,
+        "total_llr_contrib": 1.6176
+      },
+      {
+        "word": "when",
+        "count_1823": 6,
+        "rate_1823_per_1k": 11.01,
+        "rate_moore_per_1k": 4.89,
+        "rate_livingston_per_1k": 6.19,
+        "log_odds_per_occ": 0.2331,
+        "total_llr_contrib": 1.3987
+      }
+    ],
+    "top_moore_markers_in_1823": [
+      {
+        "word": "like",
+        "count_1823": 8,
+        "rate_1823_per_1k": 14.68,
+        "rate_moore_per_1k": 3.15,
+        "rate_livingston_per_1k": 1.39,
+        "log_odds_per_occ": -0.7798,
+        "total_llr_contrib": -6.2386
+      },
+      {
+        "word": "were",
+        "count_1823": 4,
+        "rate_1823_per_1k": 7.34,
+        "rate_moore_per_1k": 2.49,
+        "rate_livingston_per_1k": 0.77,
+        "log_odds_per_occ": -1.0939,
+        "total_llr_contrib": -4.3757
+      },
+      {
+        "word": "to",
+        "count_1823": 16,
+        "rate_1823_per_1k": 29.36,
+        "rate_moore_per_1k": 28.5,
+        "rate_livingston_per_1k": 22.27,
+        "log_odds_per_occ": -0.2534,
+        "total_llr_contrib": -4.0547
+      },
+      {
+        "word": "they",
+        "count_1823": 5,
+        "rate_1823_per_1k": 9.17,
+        "rate_moore_per_1k": 5.17,
+        "rate_livingston_per_1k": 2.94,
+        "log_odds_per_occ": -0.5536,
+        "total_llr_contrib": -2.768
+      },
+      {
+        "word": "ere",
+        "count_1823": 1,
+        "rate_1823_per_1k": 1.83,
+        "rate_moore_per_1k": 0.8,
+        "rate_livingston_per_1k": 0.0,
+        "log_odds_per_occ": -2.3743,
+        "total_llr_contrib": -2.3743
+      },
+      {
+        "word": "that",
+        "count_1823": 2,
+        "rate_1823_per_1k": 3.67,
+        "rate_moore_per_1k": 13.22,
+        "rate_livingston_per_1k": 4.95,
+        "log_odds_per_occ": -0.9779,
+        "total_llr_contrib": -1.9558
+      },
+      {
+        "word": "how",
+        "count_1823": 2,
+        "rate_1823_per_1k": 3.67,
+        "rate_moore_per_1k": 2.16,
+        "rate_livingston_per_1k": 0.93,
+        "log_odds_per_occ": -0.7866,
+        "total_llr_contrib": -1.5733
+      },
+      {
+        "word": "should",
+        "count_1823": 1,
+        "rate_1823_per_1k": 1.83,
+        "rate_moore_per_1k": 1.98,
+        "rate_livingston_per_1k": 0.46,
+        "log_odds_per_occ": -1.3157,
+        "total_llr_contrib": -1.3157
+      },
+      {
+        "word": "so",
+        "count_1823": 2,
+        "rate_1823_per_1k": 3.67,
+        "rate_moore_per_1k": 4.23,
+        "rate_livingston_per_1k": 2.16,
+        "log_odds_per_occ": -0.6502,
+        "total_llr_contrib": -1.3004
+      },
+      {
+        "word": "not",
+        "count_1823": 3,
+        "rate_1823_per_1k": 5.5,
+        "rate_moore_per_1k": 4.14,
+        "rate_livingston_per_1k": 2.78,
+        "log_odds_per_occ": -0.3842,
+        "total_llr_contrib": -1.1527
+      }
+    ]
+  },
+  "method4_prosody_phonetics": {
+    "combined_prosody_phoneme": {
+      "lopo_acc": 0.873015873015873,
+      "lopo_auc": 0.9284274193548387,
+      "cm": [
+        [
+          28,
+          3
+        ],
+        [
+          5,
+          27
+        ]
+      ],
+      "disputed_prob_livingston": 0.9871,
+      "disputed_winner": "livingston"
+    },
+    "prosody_meter_only": {
+      "lopo_acc": 0.8571428571428571,
+      "lopo_auc": 0.8528225806451613,
+      "cm": [
+        [
+          29,
+          2
+        ],
+        [
+          7,
+          25
+        ]
+      ],
+      "disputed_prob_livingston": 0.3624,
+      "disputed_winner": "moore"
+    },
+    "phoneme_39_only": {
+      "lopo_acc": 0.7936507936507936,
+      "lopo_auc": 0.8447580645161291,
+      "cm": [
+        [
+          26,
+          5
+        ],
+        [
+          8,
+          24
+        ]
+      ],
+      "disputed_prob_livingston": 0.9964,
+      "disputed_winner": "livingston"
+    },
+    "disputed_1823_prosody": {
+      "anapest_rate": 0.7679,
+      "iamb_rate": 0.0357,
+      "trochee_rate": 0.0,
+      "aabb_couplet_rate": 0.8929,
+      "abab_alt_rate": 0.0,
+      "end_stop_rate": 0.8929,
+      "mean_syllables_per_line": 11.3,
+      "std_syllables_per_line": 1.03
+    },
+    "author_prosody_averages": {
+      "moore_mean_anapest_rate": 0.1225,
+      "moore_max_anapest_rate": 0.686,
+      "moore_poems_over_50pct_anapest": 1,
+      "livingston_mean_anapest_rate": 0.2447,
+      "livingston_max_anapest_rate": 0.7419,
+      "livingston_poems_over_50pct_anapest": 7,
+      "moore_mean_aabb_rate": 0.359,
+      "livingston_mean_aabb_rate": 0.3309
+    },
+    "moore_top_anapestic_poems": [
+      {
+        "anapest_rate": 0.686,
+        "iamb_rate": 0.0349,
+        "trochee_rate": 0.0,
+        "aabb_couplet_rate": 0.8837,
+        "abab_alt_rate": 0.0,
+        "end_stop_rate": 0.9186,
+        "mean_syllables_per_line": 11.16,
+        "std_syllables_per_line": 1.29,
+        "id": "moore_24_pig_and_rooster",
+        "author": "moore",
+        "genre": "light_humorous"
+      },
+      {
+        "anapest_rate": 0.2857,
+        "iamb_rate": 0.1905,
+        "trochee_rate": 0.0,
+        "aabb_couplet_rate": 0.0,
+        "abab_alt_rate": 0.4545,
+        "end_stop_rate": 0.8333,
+        "mean_syllables_per_line": 8.1,
+        "std_syllables_per_line": 0.68,
+        "id": "moore_18_bunch_of_flowers",
+        "author": "moore",
+        "genre": "light_humorous"
+      },
+      {
+        "anapest_rate": 0.2143,
+        "iamb_rate": 0.5143,
+        "trochee_rate": 0.0,
+        "aabb_couplet_rate": 0.8,
+        "abab_alt_rate": 0.0,
+        "end_stop_rate": 0.8429,
+        "mean_syllables_per_line": 9.47,
+        "std_syllables_per_line": 1.3,
+        "id": "moore_13_apology_ball",
+        "author": "moore",
+        "genre": "light_humorous"
+      },
+      {
+        "anapest_rate": 0.2105,
+        "iamb_rate": 0.2368,
+        "trochee_rate": 0.0,
+        "aabb_couplet_rate": 0.2105,
+        "abab_alt_rate": 0.0,
+        "end_stop_rate": 0.5641,
+        "mean_syllables_per_line": 9.29,
+        "std_syllables_per_line": 3.57,
+        "id": "moore_14_chorus_aeschylus",
+        "author": "moore",
+        "genre": "translation"
+      },
+      {
+        "anapest_rate": 0.1951,
+        "iamb_rate": 0.2683,
+        "trochee_rate": 0.0122,
+        "aabb_couplet_rate": 0.0,
+        "abab_alt_rate": 0.4024,
+        "end_stop_rate": 0.8095,
+        "mean_syllables_per_line": 8.61,
+        "std_syllables_per_line": 1.38,
+        "id": "moore_23_the_organist",
+        "author": "moore",
+        "genre": "light_humorous"
+      }
+    ],
+    "livingston_top_anapestic_poems": [
+      {
+        "anapest_rate": 0.7419,
+        "iamb_rate": 0.0,
+        "trochee_rate": 0.0,
+        "aabb_couplet_rate": 0.1667,
+        "abab_alt_rate": 0.0435,
+        "end_stop_rate": 0.3833,
+        "mean_syllables_per_line": 10.48,
+        "std_syllables_per_line": 1.64,
+        "id": "liv_dance",
+        "author": "livingston",
+        "genre": "light_humorous"
+      },
+      {
+        "anapest_rate": 0.7333,
+        "iamb_rate": 0.0,
+        "trochee_rate": 0.0,
+        "aabb_couplet_rate": 0.0,
+        "abab_alt_rate": 0.3571,
+        "end_stop_rate": 0.1875,
+        "mean_syllables_per_line": 9.27,
+        "std_syllables_per_line": 1.18,
+        "id": "liv_montgomery",
+        "author": "livingston",
+        "genre": "serious_formal"
+      },
+      {
+        "anapest_rate": 0.6923,
+        "iamb_rate": 0.0769,
+        "trochee_rate": 0.0,
+        "aabb_couplet_rate": 0.9231,
+        "abab_alt_rate": 0.0,
+        "end_stop_rate": 0.4231,
+        "mean_syllables_per_line": 10.96,
+        "std_syllables_per_line": 1.56,
+        "id": "liv_acknow",
+        "author": "livingston",
+        "genre": "light_humorous"
+      },
+      {
+        "anapest_rate": 0.6346,
+        "iamb_rate": 0.0192,
+        "trochee_rate": 0.0385,
+        "aabb_couplet_rate": 0.0,
+        "abab_alt_rate": 0.4259,
+        "end_stop_rate": 0.8571,
+        "mean_syllables_per_line": 7.73,
+        "std_syllables_per_line": 0.96,
+        "id": "liv_country",
+        "author": "livingston",
+        "genre": "light_humorous"
+      },
+      {
+        "anapest_rate": 0.5385,
+        "iamb_rate": 0.1538,
+        "trochee_rate": 0.0,
+        "aabb_couplet_rate": 0.3,
+        "abab_alt_rate": 0.0,
+        "end_stop_rate": 0.3,
+        "mean_syllables_per_line": 10.0,
+        "std_syllables_per_line": 1.84,
+        "id": "liv_careless",
+        "author": "livingston",
+        "genre": "light_humorous_anapestic"
+      }
+    ]
+  },
+  "method5_general_impostors": {
+    "n_trials": 1000,
+    "n_impostor_poems": 26,
+    "n_impostor_poets": 10,
+    "disputed_1823_author_gi": {
+      "gi_score_livingston_vs_impostors": 0.332,
+      "gi_score_moore_vs_impostors": 0.0,
+      "gi_head_to_head_livingston_vs_moore": 0.999,
+      "gi_3way_win_rate_livingston": 0.332,
+      "gi_3way_win_rate_moore": 0.0,
+      "gi_3way_win_rate_impostor": 0.668
+    },
+    "disputed_1823_matched_doc_gi": {
+      "gi_doc_livingston_vs_impostors": 0.419,
+      "gi_doc_moore_vs_impostors": 0.218,
+      "gi_doc_head_to_head_livingston_vs_moore": 0.741
+    },
+    "disputed_head_to_head_winner": "livingston",
+    "disputed_open_set_verdict": "neither_verified_open_set",
+    "strict_lopo_h2h_acc_moore": 0.9355,
+    "strict_lopo_h2h_acc_livingston": 0.8438,
+    "strict_lopo_h2h_acc_overall": 0.8889,
+    "strict_lopo_open_set_recall_moore": 0.8065,
+    "strict_lopo_open_set_recall_livingston": 0.4688,
+    "closest_5_impostor_poets_to_1823": [
+      {
+        "poet": "Thomas Moore",
+        "cosine_dist_to_1823": 0.7839
+      },
+      {
+        "poet": "Thomas Hood",
+        "cosine_dist_to_1823": 0.8753
+      },
+      {
+        "poet": "Oliver Wendell Holmes",
+        "cosine_dist_to_1823": 0.8943
+      },
+      {
+        "poet": "Henry Wadsworth Longfellow",
+        "cosine_dist_to_1823": 0.9336
+      },
+      {
+        "poet": "Joseph Rodman Drake",
+        "cosine_dist_to_1823": 0.9398
+      }
+    ]
+  },
+  "method6_permutation_and_confounders": {
+    "permutation_null_test": {
+      "n_permutations": 5000,
+      "mfw_sweep": {
+        "mfw_100": {
+          "observed_cosine_margin_liv_adv": 0.3714,
+          "z_score": 1.28,
+          "p_value_two_sided": 0.20976
+        },
+        "mfw_200": {
+          "observed_cosine_margin_liv_adv": 0.4574,
+          "z_score": 2.1,
+          "p_value_two_sided": 0.02979
+        },
+        "mfw_300": {
+          "observed_cosine_margin_liv_adv": 0.3108,
+          "z_score": 1.81,
+          "p_value_two_sided": 0.07199
+        },
+        "mfw_500": {
+          "observed_cosine_margin_liv_adv": 0.385,
+          "z_score": 2.47,
+          "p_value_two_sided": 0.01
+        }
+      },
+      "primary_mfw300_p_two_sided": 0.07199
+    },
+    "genre_confounder_audit": {
+      "n_moore_light_humorous": 17,
+      "n_moore_serious_formal": 11,
+      "n_livingston_light_anapestic": 16,
+      "n_livingston_serious_religious_fable": 16,
+      "cosine_dist_1823_to_moore_light": 1.0606,
+      "cosine_dist_1823_to_moore_serious": 1.1488,
+      "cosine_dist_1823_to_livingston_light": 1.0017,
+      "cosine_dist_1823_to_livingston_nonlight": 0.8011,
+      "genre_adversarial_char_lr_moore_light_vs_liv_nonlight_prob_liv": 0.5145,
+      "does_liv_nonlight_still_beat_moore_light_cosine": true
+    },
+    "length_matched_545w_control": {
+      "cosine_dist_moore_545w": 1.1755,
+      "cosine_dist_livingston_545w": 0.8245,
+      "winner_545w": "livingston"
+    },
+    "closest_10_individual_poems_to_1823": [
+      {
+        "id": "moore_24_pig_and_rooster",
+        "author": "moore",
+        "title": "The Pig and the Rooster",
+        "genre": "light_humorous",
+        "words": 790,
+        "cosine_delta_to_1823": 0.7496
+      },
+      {
+        "id": "liv_frogking",
+        "author": "livingston",
+        "title": "Frog King",
+        "genre": "fable",
+        "words": 233,
+        "cosine_delta_to_1823": 0.774
+      },
+      {
+        "id": "liv_montgomery",
+        "author": "livingston",
+        "title": "Parody on the Death of Wolfe (Montgomery)",
+        "genre": "serious_formal",
+        "words": 115,
+        "cosine_delta_to_1823": 0.8054
+      },
+      {
+        "id": "liv_job",
+        "author": "livingston",
+        "title": "Job",
+        "genre": "religious",
+        "words": 142,
+        "cosine_delta_to_1823": 0.8353
+      },
+      {
+        "id": "moore_23_the_organist",
+        "author": "moore",
+        "title": "The Organist",
+        "genre": "light_humorous",
+        "words": 588,
+        "cosine_delta_to_1823": 0.8547
+      },
+      {
+        "id": "liv_bats",
+        "author": "livingston",
+        "title": "A Fable (Bats)",
+        "genre": "fable",
+        "words": 239,
+        "cosine_delta_to_1823": 0.8623
+      },
+      {
+        "id": "liv_easter",
+        "author": "livingston",
+        "title": "Easter",
+        "genre": "religious",
+        "words": 219,
+        "cosine_delta_to_1823": 0.8748
+      },
+      {
+        "id": "liv_vine",
+        "author": "livingston",
+        "title": "The Vine and Oak",
+        "genre": "fable",
+        "words": 158,
+        "cosine_delta_to_1823": 0.8898
+      },
+      {
+        "id": "liv_beekman",
+        "author": "livingston",
+        "title": "Letter to my Brother Beekman",
+        "genre": "light_humorous_anapestic",
+        "words": 396,
+        "cosine_delta_to_1823": 0.8938
+      },
+      {
+        "id": "liv_marriage",
+        "author": "livingston",
+        "title": "Epithalamium",
+        "genre": "serious_formal",
+        "words": 198,
+        "cosine_delta_to_1823": 0.9293
+      }
+    ]
+  }
+}
