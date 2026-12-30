@@ -1,0 +1,60 @@
+## Independent blind referee report — v3
+
+**All four Round-2 defects are substantively resolved.** I reviewed the four requested files and independently reran the reproduction pipeline in memory against the supplied raw sources. The regenerated CSV and JSON agree with the submitted results. The source Parquet checksum also matches the [official LIST v1.2 deposit](https://zenodo.org/records/10473706).
+
+| Round-2 defect | Assessment | Independent verification |
+|---|---|---|
+| 1. Praedia lintel | **Resolved** | 28 retained, 25 EDCS-linked, 4 independently corroborated |
+| 2. Exclusion accounting | **Resolved** | 150 = 3 + 10 + 95 + 14 + 28, with disjoint categories |
+| 3. Stratified baseline | **Resolved** | 10,000 unique unordered pairs, one dual-gate match, zero overlap with retained pairs |
+| 4. Scope and provenance | **Resolved** | Claims appropriately bounded to LIST v1.2 and cached EDH, with explicit no-object provenance |
+
+### 1. Epigraphic adjudication
+
+The restoration of `HD020292`/`HD023741` is justified. The cached records have identical diplomatic texts, ten shared rare tokens and a common LIST `partner_link` under `EDCS-25601522`.
+
+Independent scholarship explicitly establishes the concordance **AE 1895, 32 = AE 1907, 155 = CIL VIII 26415 = ILS 6024**. [Naddari and Hamrouni, p. 426](https://www.academia.edu/123215428/Sodalitas_et_sodales_dans_une_inscription_monumentale_de_Sousse_l_antique_Hadrumetum_les_FLORENTII) supply the concordance, while [Khanoussi and Mastino, p. 161](https://www.attiliomastino.it/images/PubblicazioniperAnnodiUscita/293%20demougin%20coll.%20456%20khanoussi%20-%20mastino.pdf#page=15) identify the individual inscribed lintel.
+
+The resulting adjudication tiers reconcile correctly, with four corroborated, 22 probable EDCS-linked and two probable unlinked pairs. I also confirmed the Adony museum concordance in [Lupa 9095](https://lupa.at/9095).
+
+### 2. Exclusion accounting
+
+Both partitions reproduce exactly.
+
+- **244 = 25 + 65 + 4 + 150**
+- **150 = 3 + 10 + 95 + 14 + 28**
+
+The 14 manual exclusions are individually documented, unique and disjoint from the retained catalog. The 90.16% Pilhofer 638 pair correctly enters through the shared-catalog exception.
+
+### 3. Stratified random-pair baseline
+
+Independent replay with seed `20261229` produced 10,473 draws, including 473 rejected repetitions, yielding 10,000 unique pairs across 112 eligible strata and 22,364 records.
+
+| Statistic | Reproduced |
+|---|---:|
+| Median similarity | 38.96% |
+| At least three shared rare tokens | 10 |
+| Similarity ≥85% | 5 |
+| Both gates | 1 |
+| Overlap with retained catalog | 0 |
+
+The sole dual-gate pair, `HD072574`/`HD072575`, scores 88.46% and shares three rare tokens. Cached EDH confirms distinct Byllis statue bases honoring Terentianus and Maximus, with the same paternal dedicator.
+
+One important methodological qualification remains. Only **one of the 28 retained pairs** is eligible for this stratified sampling design. All 25 EDCS-linked pairs have missing province information on one side. The revised report appropriately limits the baseline to descriptive similarity statistics, so this does not invalidate its stated inference.
+
+### 4. Scope and provenance
+
+All 56 retained HD identifiers resolve to separate cached records and separate LIST rows. I confirmed zero reciprocal HD references in the specified fields, 26 pairs with distinct TM identifiers and two with missing TM information.
+
+The explicit distinction between four corroborated duplicates and 24 probable candidates is scientifically appropriate. The limitations concerning live EDCS, Trismegistos, downstream bias and print scholarship are adequate. The `no-object` and `location: none` declarations are appropriate for this metadata audit.
+
+### Minor nonblocking corrections
+
+- `reproduce_epigraphy_audit.py`, lines 12 and 33, retains obsolete counts of 27 and 41. Update them to 28 and 42.
+- Line 174 still calls the baseline a negative control. Align this comment with the revised report.
+- The reported 99.11% retained median derives from rounded pair scores. Full-precision calculation gives 99.10%.
+- Add the explicit Naddari and Hamrouni citation for the lintel concordance.
+
+**Summary:** The revised finding is reproducible, epigraphically defensible and appropriately scoped for publication as a digital concordance audit. The remaining issues are editorial or numerically immaterial. None warrants another substantive revision round.
+
+VERDICT: ACCEPT

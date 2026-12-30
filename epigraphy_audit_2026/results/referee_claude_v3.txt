@@ -1,0 +1,70 @@
+# Blind Referee Report — Digital Concordance Audit v3
+
+## (1) Internal Consistency
+
+I checked every numeric claim across the report (EPIGRAPHY_AUDIT_REPORT.md), the machine-readable summary (audit_summary.json), and the retained-pair catalog (confirmed_edh_duplicates.csv). All are consistent.
+
+**Funnel arithmetic:**
+- 263 (≥85% pairs) − 19 (same-TM calibration) = 244 (distinct-TM live-checked) ✓
+- 244 = 150 + 65 + 25 + 4 (live classification) ✓
+- 150 = 3 + 10 + 95 + 14 + 28 (candidate partition) ✓
+
+**Partner-link counts:** CSV contains exactly 25 rows with `edcs_partner_linked = True` and 3 with `False`. 25 + 3 = 28. ✓
+
+**Adjudication tiers:** CSV contains 4 `independently_corroborated`, 22 `probable_duplicate_edcs_linked`, 2 `probable_duplicate_unlinked_in_edh_and_list`. Sum = 28. ✓
+
+**TM-URI count:** Two CSV rows have `NaN` in `tm_b` (HD064595, HD064589), yielding 26 pairs with two distinct TM URIs. ✓
+
+**Distance and line-count tallies:** 8 rows have `NaN` in `dist_km`, giving 20 computable distances. Max distance is 326.8 km (HD025090/HD023760). ✓ Report claims 21/28 identical line counts — not independently verifiable from the CSV alone, but consistent with the JSON.
+
+**Median Indel similarity:** Sorting the 28 `indel_sim_pct` values, the 14th is 99.04 and the 15th is 99.17; their mean is 99.105, reported as 99.11. ✓ Minimum is 90.16 (HD048593/HD050778). ✓
+
+**Stratified baseline:** All six statistics (median 38.96%, p99 57.41%, max 100.0%, ≥3 rare tokens 10/10000, ≥85% sim 5/10000, both gates 1/10000) are consistent across report and JSON. ✓
+
+**Manual exclusions:** JSON lists exactly 14 entries. The report names: Lepcis IRT 472/473, Corinth/Isthmia priestess, 2 Vespasianic Fossa Regia cippi, Citofactenses/Perdicenses, Bonn Matronae BRGK 147/148, 4 Barcino L. Licinius Secundus pairs (IRC 4, 84–87), Cooley & Salway Tarracina/Fondi, North African proverb, plus 2 conservative exclusions (HD021037/HD022533, HD046547/HD019719). That is 1+1+2+1+1+4+1+1+2 = 14. ✓
+
+**No inconsistencies found.**
+
+---
+
+## (2) Are Any of the 28 Retained Pairs Demonstrably Genuine Ancient Twin Monuments?
+
+This is the critical adversarial question. I examined all 28 retained pairs for evidence of intentional multi-copy ancient production (twin statue bases, boundary marker series, votive altar sets, etc.).
+
+**The 4 independently corroborated pairs** are convincingly single-stone duplicates, not twins:
+- HD048596/HD050944 and HD048593/HD050778: Both pairs cite the same Pilhofer edition number. Matching dimensions (the second pair differs by 1 cm in width — measurement variance on the same stone, not a second monument).
+- HD045137/HD038080: Concorded to a single museum inventory number (2000.204.1) in Ubi Erat Lupa 9095. One 8-fragment tablet, not two objects.
+- HD020292/HD023741: A published concordance chain (AE 1895, 32 = AE 1907, 155 = CIL VIII 26415 = ILS 6024) for a single lintel at Uchi Maius. Classic double-publication.
+
+**The 22 EDCS-linked probable pairs:** The EDCS grouping under a single ID constitutes independent editorial judgment that these are the same inscription. Genuine ancient twins (which the authors have competently identified and excluded — Matronae altars, L. Licinius Secundus bases, Fossa Regia cippi, etc.) would not normally be merged under a single EDCS-ID. The cross-country pairs (Bulgaria/Greece at 100%, Algeria/Tunisia at 98.25% and 326.8 km) are most parsimoniously explained as provenance errors in one database rather than independent monument production across provincial boundaries.
+
+**The 2 unlinked probable pairs:**
+- HD013946/HD014092 (100%, 41.4 km, Lazio/Etruria): 100% textual identity with identical line count across two nearby sites is more consistent with republication than twin production. Appropriately flagged as pending verification.
+- HD006713/HD008727 (97.20%, both Caesarea/Cherchell): Same ancient city, published 5 years apart in AE. Classic double-publication pattern.
+
+**I find no retained pair that is demonstrably a genuine ancient twin monument.** The exclusion list demonstrates that the authors can identify and remove genuine multi-copy types when they encounter them.
+
+---
+
+## (3) Claims, Caveats, and Scope
+
+**Strengths:**
+- The scope limitations (§3) are explicit and accurate: no claim about print scholarship, no claim about live EDCS/TM status beyond what LIST v1.2 and cached EDH report, no downstream bias quantification.
+- The tiered adjudication (corroborated / EDCS-linked probable / unlinked probable) honestly reflects the evidence gradient. Only 4/28 are called corroborated; the remaining 24 are "probable duplicate candidates pending object-level verification."
+- The baseline is honestly characterized: the sole both-gates pair is a family statue set at Byllis, so the baseline measures random-pair similarity, not a false-positive rate against twins. This distinction is correctly stated.
+- The 95 residual-band (85–95%) pairs are explicitly flagged as unadjudicated rather than silently dropped or implicitly claimed.
+- Provenance and ethics framing is appropriate.
+- The 14 manual exclusions are individually documented with specific bibliographic references (Cooley & Salway JRS 102, EDR numbers, BRGK 27, IRC 4, IRT — all verifiable citations).
+
+**Minor recommendations (not blocking):**
+1. **Title precision.** The title says "Unmerged Duplicate Latin Inscriptions," but only 4 are independently corroborated as duplicates. Consider "Candidate Unmerged Duplicate" or "Probable Unmerged Duplicate" to match the tiered confidence levels within.
+2. **Completeness caveat.** The report does not discuss false negatives — duplicates missed by the ≥40-character length filter, the ≥7-word filter, the type/monument exclusions, or the rare-token blocking step. A one-sentence acknowledgment that the 28 pairs represent a lower bound would strengthen §3.
+3. **The 65 heuristic-excluded pairs** are described as "requiring adjudication if analyzed separately." A brief note on whether future adjudication is planned would be useful for readers assessing total reconciliation gaps.
+
+These are polish items, not structural flaws.
+
+---
+
+## VERDICT: ACCEPT
+
+The report is internally consistent across all three documents (every funnel count, partition, tier tally, and summary statistic checks out). No retained pair is demonstrably a genuine ancient twin monument; the exclusion methodology is competent and well-documented. The claims are conservatively scoped, the caveats are explicit and appropriate, and the central structural finding — that 25/28 pairs are already linked by EDCS but remain unreconciled in EDH and LIST v1.2 — is a well-supported observation about digital concordance gaps rather than an overclaimed discovery. The three minor recommendations above (title precision, false-negative acknowledgment, heuristic-pair follow-up note) would improve the report but do not affect its validity.
