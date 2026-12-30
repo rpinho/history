@@ -1,0 +1,30 @@
+I checked each fix against the files, the digitized source text and the JPL server. I did not rerun the full audit or open earlier referee verdicts.
+
+**Blocking fixes**
+
+1. **DE422 citation: fixed.** `REPORT.md:56` now cites `de422.bsp` directly.
+   - The JPL URL is live, and its file size (652,973,056 bytes) matches the local kernel exactly.
+   - The kernel covers -3000-11-12 to 3000-01-29, consistent with the stated range.
+   - `build_master_audit.py:369` loads this same file.
+
+2. **AM 6738 exclusion row: fixed.** `REPORT.md:19` matches `lavr26.htm`.
+   - The source gives May 10, Friday, 5th week after Easter, with the sun three-cornered `ӕко и коврига`, then `аки звѣзда`, then rising again.
+   - I computed 1230 May 10 as a Friday and May 14 as a Tuesday (Julian), as the chronicle says.
+   - A solar eclipse on May 10 is impossible, because the May 14 eclipse fixes the new moon four days later. The exclusion is sound, and "refraction/mirage" is a reasonable interpretation.
+
+**Polish items**
+
+3. **All three applied.**
+   - The docstring says "v5, final" (`build_master_audit.py:3`).
+   - The comment says 1060-1440 and matches the filter (`make_figures.py:13`, `:25`).
+   - The Panel B legend has an opaque background, and the PNG has been regenerated. Both scripts compile.
+
+**Remaining nits (non-blocking)**
+
+- **Panel B legend covers data.** The new background hides the top of the 1257 Samalas bar (59.42 Tg S), part of the 1258 line and the arrowhead. The value is still printed in the label. Raising `ylim` to about 85 or moving the legend above the axes would fix it.
+- **Omitted word in the AM 6738 row.** The source says the sun became like a star `тако и погибе` ("and so perished/vanished"), but the row says only "shrank like a star". "Perished" is also a keyword in the report's severity tiers, so I recommend "shrank like a star and vanished (*погибе*), then rose normally".
+- **Leftover version label.** `build_master_audit.py:11` still says "Key v4 guarantees".
+
+Both blocking issues are resolved, and none of the nits affects a result or conclusion.
+
+VERDICT: ACCEPT

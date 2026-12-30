@@ -1,0 +1,8 @@
+All four v5 corrections independently verified.
+
+- **REPORT.md** — Funeral parhelia correctly dated 1142 Jan 23, distinct from Novgorod 1141 Apr 1.
+- **master_summary.json** — Version confirmed as `v5 (final)`.
+- **verify_ephemeris.py** — Live execution passed all six checks. L09 independently recomputed at +13.60192°.
+- **make_figures.py** — Volcanic filter starts at 1060 and includes 1064 and 1067. A stale comment says 1090, with no functional impact.
+
+VERDICT: ACCEPT

@@ -1,0 +1,66 @@
+{
+  "version": "v5 (final)",
+  "corpus": "Big Three Medieval East Slavic Chronicles (1064-1430 CE): Laurentian codex proper (PSRL 1, lavr01-29, 852-1305), Hypatian codex (PSRL 2, ipat01-38, 852-1292), Novgorod First Chronicle (PSRL 3 / Nasonov 1950, novg01-35, 1016-1446)",
+  "ephemeris": "JPL DE422 + HMNAO 2021 Delta-T (11-point [-3s, +3s] grid) + +-100 km solar spatial sensitivity + Danjon (1.01*pi_moon) brentq lunar U3",
+  "volcanic_catalog": "eVolv2k_version4 (Sigl & Toohey 2024, PANGAEA.971968)",
+  "solar_records_total": 38,
+  "solar_records_compatible_visible": 37,
+  "solar_records_unresolved": 1,
+  "unique_city_x_eclipse_n": 31,
+  "unique_eclipse_events_n": 23,
+  "spearman_dedup_city_x_eclipse_ignoring_event_dependence": {
+    "rho": 0.5376,
+    "p_value": 0.001815
+  },
+  "event_clustered_permutation_unrestricted": {
+    "n_clusters": 23,
+    "rho": 0.4346,
+    "p_onesided": 0.0207
+  },
+  "event_clustered_permutation_multiplicity_stratified": {
+    "n_perms": 20000,
+    "exact": false,
+    "p_onesided": 0.13544
+  },
+  "mann_whitney_tier3_vs_tier12": {
+    "n_t3": 5,
+    "n_t12": 26,
+    "U": 113.0,
+    "p_onesided": 0.0037
+  },
+  "sensitivity_tier1_vs_tier2_only": {
+    "n": 26,
+    "rho": 0.3581,
+    "p_value": 0.07244
+  },
+  "sensitivity_recode_S07_S31_to_T3": {
+    "event_rho": 0.4038,
+    "stratified_p": 0.17364
+  },
+  "sensitivity_recode_S19_to_T2": {
+    "event_rho": 0.4346,
+    "stratified_p": 0.14594
+  },
+  "solar_tier_summary_dedup": {
+    "Tier 1: Unqualified 'sign / darkening'": {
+      "n": 11,
+      "min_mag": 0.3519,
+      "median_mag": 0.7257,
+      "max_mag": 0.9467
+    },
+    "Tier 2: Explicit crescent / 'moon of N days' / 'little remained'": {
+      "n": 15,
+      "min_mag": 0.6392,
+      "median_mag": 0.9007,
+      "max_mag": 0.9614
+    },
+    "Tier 3: 'Stars visible' OR unqualified 'perished / totally perished'": {
+      "n": 5,
+      "min_mag": 0.7576,
+      "median_mag": 1.0043,
+      "max_mag": 1.0189
+    }
+  },
+  "lunar_records_total": 10,
+  "veil_records_total": 3
+}
