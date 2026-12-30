@@ -1,0 +1,26 @@
+{
+  "_note": "Exact codspellcorrex labels from UKDS SN 854104 cods.txt. Frozen 2026-12-12 before any trend was computed. Labels not listed are counted only in the denominator.",
+  "plague": ["Plague"],
+  "smallpox": ["Smallpox", "Flox and Smallpox"],
+  "fever": ["Fever", "Spotted Fever", "Purples", "Spotted Fever and Purples", "Fever, Typhus", "Typhus Fever", "Malignant Fever", "Hectic Fever", "Brain Fever", "Fever, Malignant Fever, Scarlet Fever, Spotted Fever and Purples"],
+  "consumption": ["Consumption", "Tissick", "Asthma and Tissick"],
+  "infant": ["Convulsions", "Teeth", "Teething", "Dentition or Teething", "Chrisoms", "Infants", "Thrush", "Thrush and Canker", "Black Thrush", "Overlaid"],
+  "convulsions_only": ["Convulsions"],
+  "dropsy": ["Dropsy", "Tympany", "Dropsy of the Chest"],
+  "ague": ["Ague", "Fever, Intermittent or Ague"],
+  "childbed": ["Childbed", "Childbirth"],
+  "flux": ["Griping in the Guts", "Gripes", "Flux", "Bloody Flux", "Bloody Flux and Flux", "White Flux", "Scowring", "Looseness", "Twisting of the gut", "Colic Gripes and Twisting of the gut", "Plague in the guts", "Vomiting and Looseness"],
+  "measles": ["Measles"],
+  "whooping_cough": ["Whooping Cough", "Chincough", "Cough and Whooping Cough"],
+  "scurvy": ["Scurvy"],
+  "rickets": ["Rickets"],
+  "aged": ["Aged", "Old Age and Debility", "Age and Debility"],
+  "_artefact_single_labels": {
+    "Aged": {"merged_group": "aged", "label_end": 1819},
+    "Chrisoms": {"merged_group": "chrisoms_infants", "label_end": 1727},
+    "Griping in the Guts": {"merged_group": "griping_gripes", "label_end": 1747},
+    "Flox and Smallpox": {"merged_group": "smallpox", "label_end": 1701}
+  },
+  "chrisoms_infants": ["Chrisoms", "Infants"],
+  "griping_gripes": ["Griping in the Guts", "Gripes"]
+}

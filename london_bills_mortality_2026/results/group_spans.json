@@ -1,0 +1,86 @@
+{
+ "plague": [
+  1647,
+  1679
+ ],
+ "smallpox": [
+  1647,
+  1845
+ ],
+ "fever": [
+  1647,
+  1845
+ ],
+ "consumption": [
+  1647,
+  1845
+ ],
+ "infant": [
+  1647,
+  1845
+ ],
+ "convulsions_only": [
+  1647,
+  1845
+ ],
+ "dropsy": [
+  1647,
+  1845
+ ],
+ "ague": [
+  1647,
+  1845
+ ],
+ "childbed": [
+  1647,
+  1845
+ ],
+ "flux": [
+  1647,
+  1830
+ ],
+ "measles": [
+  1647,
+  1845
+ ],
+ "whooping_cough": [
+  1674,
+  1845
+ ],
+ "scurvy": [
+  1647,
+  1818
+ ],
+ "rickets": [
+  1647,
+  1811
+ ],
+ "aged": [
+  1647,
+  1845
+ ],
+ "chrisoms_infants": [
+  1647,
+  1754
+ ],
+ "griping_gripes": [
+  1654,
+  1818
+ ],
+ "label:Aged": [
+  1647,
+  1819
+ ],
+ "label:Chrisoms": [
+  1647,
+  1727
+ ],
+ "label:Griping in the Guts": [
+  1654,
+  1747
+ ],
+ "label:Flox and Smallpox": [
+  1654,
+  1701
+ ]
+}

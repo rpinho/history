@@ -1,0 +1,12 @@
+data/raw/
+__pycache__/
+.DS_Store
+notes/*.html
+.venv/
+notes/
+results/log_*.txt
+CLEAN_ROOM_*/
+referee_*_stream.jsonl
+referee_*_err.log
+referee_r1_prompt.txt
+_release/

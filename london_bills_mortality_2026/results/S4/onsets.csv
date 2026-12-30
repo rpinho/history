@@ -1,0 +1,16 @@
+group,k,knots,onset,ci5,ci95,boot_median,none_share,median_annual_count,underpowered,artefact_suspect,artefact_refit_onset,verdicts
+plague,1,1685,,1670.0,1670.0,1670.0,0.675,0.0,True,,,
+smallpox,1,1791,1791.0,1781.0,1799.0,1791.0,0.0,1541.0,False,,,variolation_1721=AFTER; mass_inoculation_1763=AFTER; vaccination_1798=AT
+fever,2,1686;1788,1788.0,1693.85,1794.15,1787.0,0.01,2838.5,False,,,fever_hospital_1802=BEFORE
+dropsy,2,1682;1784,,,,,1.0,872.0,False,,,digitalis_1785=NONE
+childbed,1,1742,,,,,1.0,219.5,False,,,lying_in_1739_1752=NONE
+ague,0,,,1670.0,1775.0,1670.0,0.745,5.0,True,,,cinchona_1672=UNDERPOWERED
+scurvy,3,1690;1716;1784,1784.0,1772.8,1804.0,1786.0,0.505,4.0,True,,,lind_1753=UNDERPOWERED
+infant,3,1708;1775;1819,1775.0,1736.5,1785.0,1774.0,0.0,6002.5,False,,,
+convulsions_only,3,1704;1776;1813,1776.0,1759.95,1791.0,1776.0,0.0,4961.0,False,,,
+consumption,3,1722;1737;1793,,,,,1.0,4134.0,False,,,
+flux,2,1799;1815,1815.0,1811.0,1818.0,1815.0,0.0,148.5,False,,,
+measles,0,,,1801.5,1817.25,1811.5,0.98,149.5,False,,,
+whooping_cough,2,1700;1740,,,,,1.0,137.0,False,,,
+rickets,3,1702;1768;1783,1670.0,1670.0,1704.0,1670.0,0.25,52.0,False,,,
+aged,3,1715;1792;1819,,1817.0,1819.0,1819.0,0.765,1517.5,False,,,

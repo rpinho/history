@@ -1,0 +1,328 @@
+[
+ {
+  "k": 1,
+  "knots": [
+   1685.0
+  ],
+  "onset": null,
+  "ci5": 1670.0,
+  "ci95": 1670.0,
+  "boot_median": 1670.0,
+  "none_share": 0.675,
+  "n_years": 31,
+  "t0": 1670.0,
+  "t1": 1700.0,
+  "group": "plague",
+  "median_annual_count": 0.0,
+  "underpowered": true,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 1,
+  "knots": [
+   1791.0
+  ],
+  "onset": 1791.0,
+  "ci5": 1781.0,
+  "ci95": 1799.0,
+  "boot_median": 1791.0,
+  "none_share": 0.0,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "smallpox",
+  "median_annual_count": 1541.0,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {
+   "variolation_1721": "AFTER",
+   "mass_inoculation_1763": "AFTER",
+   "vaccination_1798": "AT"
+  }
+ },
+ {
+  "k": 2,
+  "knots": [
+   1686.0,
+   1788.0
+  ],
+  "onset": 1788.0,
+  "ci5": 1693.85,
+  "ci95": 1794.15,
+  "boot_median": 1787.0,
+  "none_share": 0.010000000000000009,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "fever",
+  "median_annual_count": 2838.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {
+   "fever_hospital_1802": "BEFORE"
+  }
+ },
+ {
+  "k": 2,
+  "knots": [
+   1682.0,
+   1784.0
+  ],
+  "onset": null,
+  "ci5": null,
+  "ci95": null,
+  "boot_median": null,
+  "none_share": 1.0,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "dropsy",
+  "median_annual_count": 872.0,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {
+   "digitalis_1785": "NONE"
+  }
+ },
+ {
+  "k": 1,
+  "knots": [
+   1742.0
+  ],
+  "onset": null,
+  "ci5": null,
+  "ci95": null,
+  "boot_median": null,
+  "none_share": 1.0,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "childbed",
+  "median_annual_count": 219.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {
+   "lying_in_1739_1752": "NONE"
+  }
+ },
+ {
+  "k": 0,
+  "knots": [],
+  "onset": null,
+  "ci5": 1670.0,
+  "ci95": 1775.0,
+  "boot_median": 1670.0,
+  "none_share": 0.745,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "ague",
+  "median_annual_count": 5.0,
+  "underpowered": true,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {
+   "cinchona_1672": "UNDERPOWERED"
+  }
+ },
+ {
+  "k": 3,
+  "knots": [
+   1690.0,
+   1716.0,
+   1784.0
+  ],
+  "onset": 1784.0,
+  "ci5": 1772.8,
+  "ci95": 1804.0,
+  "boot_median": 1786.0,
+  "none_share": 0.505,
+  "n_years": 149,
+  "t0": 1670.0,
+  "t1": 1818.0,
+  "group": "scurvy",
+  "median_annual_count": 4.0,
+  "underpowered": true,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {
+   "lind_1753": "UNDERPOWERED"
+  }
+ },
+ {
+  "k": 3,
+  "knots": [
+   1708.0,
+   1775.0,
+   1819.0
+  ],
+  "onset": 1775.0,
+  "ci5": 1736.5,
+  "ci95": 1785.0,
+  "boot_median": 1774.0,
+  "none_share": 0.0,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "infant",
+  "median_annual_count": 6002.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 3,
+  "knots": [
+   1704.0,
+   1776.0,
+   1813.0
+  ],
+  "onset": 1776.0,
+  "ci5": 1759.95,
+  "ci95": 1791.0,
+  "boot_median": 1776.0,
+  "none_share": 0.0,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "convulsions_only",
+  "median_annual_count": 4961.0,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 3,
+  "knots": [
+   1722.0,
+   1737.0,
+   1793.0
+  ],
+  "onset": null,
+  "ci5": null,
+  "ci95": null,
+  "boot_median": null,
+  "none_share": 1.0,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "consumption",
+  "median_annual_count": 4134.0,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 2,
+  "knots": [
+   1799.0,
+   1815.0
+  ],
+  "onset": 1815.0,
+  "ci5": 1811.0,
+  "ci95": 1818.0,
+  "boot_median": 1815.0,
+  "none_share": 0.0,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "flux",
+  "median_annual_count": 148.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 0,
+  "knots": [],
+  "onset": null,
+  "ci5": 1801.5,
+  "ci95": 1817.25,
+  "boot_median": 1811.5,
+  "none_share": 0.98,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "measles",
+  "median_annual_count": 149.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 2,
+  "knots": [
+   1700.0,
+   1740.0
+  ],
+  "onset": null,
+  "ci5": null,
+  "ci95": null,
+  "boot_median": null,
+  "none_share": 1.0,
+  "n_years": 156,
+  "t0": 1674.0,
+  "t1": 1829.0,
+  "group": "whooping_cough",
+  "median_annual_count": 137.0,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 3,
+  "knots": [
+   1702.0,
+   1768.0,
+   1783.0
+  ],
+  "onset": 1670.0,
+  "ci5": 1670.0,
+  "ci95": 1704.0,
+  "boot_median": 1670.0,
+  "none_share": 0.25,
+  "n_years": 142,
+  "t0": 1670.0,
+  "t1": 1811.0,
+  "group": "rickets",
+  "median_annual_count": 52.0,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 3,
+  "knots": [
+   1715.0,
+   1792.0,
+   1819.0
+  ],
+  "onset": null,
+  "ci5": 1817.0,
+  "ci95": 1819.0,
+  "boot_median": 1819.0,
+  "none_share": 0.765,
+  "n_years": 160,
+  "t0": 1670.0,
+  "t1": 1829.0,
+  "group": "aged",
+  "median_annual_count": 1517.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ }
+]

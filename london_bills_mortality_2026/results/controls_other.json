@@ -1,0 +1,78 @@
+{
+ "C2": {
+  "top5": [
+   [
+    1665,
+    27.3,
+    97303
+   ],
+   [
+    1800,
+    2.4,
+    23054
+   ],
+   [
+    1741,
+    2.3,
+    32170
+   ],
+   [
+    1762,
+    2.3,
+    26273
+   ],
+   [
+    1763,
+    2.2,
+    26083
+   ]
+  ],
+  "pass_": true
+ },
+ "C3": {
+  "status": "NOT RUN AS FROZEN (see DEVIATIONS D4)",
+  "graunt_text_values": {
+   "1603": 38244,
+   "1622": 8000,
+   "1623": 11000,
+   "1624": 12210,
+   "1625": 54265,
+   "1626": null
+  },
+  "ratio_1625_to_1624": 4.44,
+  "plague_share_1625": 0.684,
+  "source": "Graunt, Natural and Political Observations, ch. I s.3-4 and ch. IV s.1-13 (Hull ed. 1899, Wikisource)"
+ },
+ "C6": {
+  "weeks_matched": 201,
+  "start_day_mismatch": 6,
+  "columns": [
+   "smallpox",
+   "fever",
+   "consumption",
+   "convulsions"
+  ],
+  "cells": 801,
+  "identical": 0.9988,
+  "within1": 0.9988,
+  "by_cause": {
+   "smallpox": [
+    198,
+    0.9949
+   ],
+   "fever": [
+    201,
+    1.0
+   ],
+   "consumption": [
+    201,
+    1.0
+   ],
+   "convulsions": [
+    201,
+    1.0
+   ]
+  },
+  "pass_": true
+ }
+}

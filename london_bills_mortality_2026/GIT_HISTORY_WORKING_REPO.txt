@@ -1,0 +1,86 @@
+Working-repository history (local git; timestamps self-asserted). FREEZE.txt was committed at c5956e2, before any trend was computed.
+
+c5956e2 2026-12-12T08:22:58-05:00 FREEZE: groups, change-point method, controls and predictions before analysis
+
+ .gitignore         |   4 ++
+ FREEZE.txt         | 132 +++++++++++++++++++++++++++++++++++++++++++++++++++++
+ PRIOR_ART.md       |  57 +++++++++++++++++++++++
+ freeze/groups.json |  26 +++++++++++
+ 4 files changed, 219 insertions(+)
+169924f 2026-12-12T08:24:29-05:00 Onset-rule fix found on synthetic data before real fits (DEVIATIONS D1-D3)
+
+ .gitignore              |   1 +
+ DEVIATIONS.md           |  18 +++++++
+ src/build_series.py     |  44 +++++++++++++++++
+ src/changepoint.py      | 124 ++++++++++++++++++++++++++++++++++++++++++++++++
+ src/test_changepoint.py |  13 +++++
+ 5 files changed, 200 insertions(+)
+3841663 2026-12-12T10:15:39-05:00 Analysis, controls, sensitivity runs, post-hoc checks, figure and README
+
+ .gitignore                     |   5 +
+ DEVIATIONS.md                  |  14 ++
+ LICENSE                        | 396 +++++++++++++++++++++++++++++++++++++
+ PRIOR_ART.md                   |   6 +-
+ README.md                      | 103 ++++++++++
+ figures/timeline.svg           | 105 ++++++++++
+ freeze/chnm_laxton.sha256      |   1 +
+ results/LICENSE-DATA           | 438 +++++++++++++++++++++++++++++++++++++++++
+ results/S1/controls_fit.json   | 107 ++++++++++
+ results/S1/onsets.csv          |  16 ++
+ results/S1/onsets.json         | 333 +++++++++++++++++++++++++++++++
+ results/S2/controls_fit.json   | 106 ++++++++++
+ results/S2/onsets.csv          |  16 ++
+ results/S2/onsets.json         | 335 +++++++++++++++++++++++++++++++
+ results/S3/controls_fit.json   | 107 ++++++++++
+ results/S3/onsets.csv          |  16 ++
+ results/S3/onsets.json         | 333 +++++++++++++++++++++++++++++++
+ results/S4/controls_fit.json   | 103 ++++++++++
+ results/S4/onsets.csv          |  16 ++
+ results/S4/onsets.json         | 328 ++++++++++++++++++++++++++++++
+ results/annual_series.csv      | 181 +++++++++++++++++
+ results/controls_other.json    |  78 ++++++++
+ results/group_spans.json       |  86 ++++++++
+ results/main/controls_fit.json | 107 ++++++++++
+ results/main/onsets.csv        |  16 ++
+ results/main/onsets.json       | 333 +++++++++++++++++++++++++++++++
+ results/per_head_1664_1800.csv | 137 +++++++++++++
+ results/posthoc.json           |  55 ++++++
+ src/controls_other.py          |  67 +++++++
+ src/fetch_data.sh              |  12 ++
+ src/make_figure.py             |  75 +++++++
+ src/posthoc.py                 |  48 +++++
+ src/run_all.sh                 |   6 +
+ src/run_main.py                | 146 ++++++++++++++
+ 34 files changed, 4228 insertions(+), 3 deletions(-)
+6c16b97 2026-12-12T10:35:31-05:00 Referee R1 (ACCEPT_WITH_EDITS) edits: Unknown denominator (S5), smallpox fragility, failed-validation label, C6 dedupe, prior art, licences
+
+ .gitignore                   |   1 +
+ DEVIATIONS.md                |  24 ++-
+ LAUNCH_FACTS.md              |  59 +++++++
+ PRIOR_ART.md                 |  16 +-
+ README.md                    | 121 +++++++++------
+ figures/timeline.svg         |  10 +-
+ referee/round1.md            | 234 ++++++++++++++++++++++++++++
+ referee/round1_prompt.txt    |  30 ++++
+ results/S5/controls_fit.json | 107 +++++++++++++
+ results/S5/onsets.csv        |  16 ++
+ results/S5/onsets.json       | 334 +++++++++++++++++++++++++++++++++++++++
+ results/annual_series.csv    | 362 +++++++++++++++++++++----------------------
+ results/controls_other.json  |  12 +-
+ results/posthoc_r1.json      | 354 ++++++++++++++++++++++++++++++++++++++++++
+ src/LICENSE                  |  21 +++
+ src/build_series.py          |   1 +
+ src/controls_other.py        |   4 +-
+ src/fetch_data.sh            |   3 +-
+ src/make_figure.py           |   8 +-
+ src/posthoc_r1.py            |  71 +++++++++
+ src/run_main.py              |   3 +-
+ 21 files changed, 1542 insertions(+), 249 deletions(-)
+6b21a65 2026-12-12T10:37:37-05:00 ignore release export
+
+ .gitignore | 1 +
+ 1 file changed, 1 insertion(+)
+b6fe65c 2026-12-12T10:37:55-05:00 Keep referee prompt local (agent working file)
+
+ referee/round1_prompt.txt | 30 ------------------------------
+ 1 file changed, 30 deletions(-)

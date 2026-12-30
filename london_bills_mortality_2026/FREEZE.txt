@@ -1,0 +1,132 @@
+FREEZE — bills_mortality_1212
+Frozen 2026-12-12, before any time trend, change point or per-cause series was computed.
+What I had seen at freeze time: the cause-label inventory (label, first/last year, total count,
+number of weeks present) and the per-decade count of weeks with cause data. Nothing else.
+Any change after this commit is logged in DEVIATIONS.md with its reason.
+
+QUESTION
+When did each major killer in the London Bills of Mortality (1644-1845) begin its sustained
+decline, and did that date fall before, at, or after the intervention usually credited for it?
+Which apparent declines are recording artefacts (renamed or merged labels)?
+
+DATA
+Primary: Smith, Davenport & Newton (2020), London weekly bills of mortality 1644-1849,
+UK Data Service SN 854104, doi:10.5255/UKDA-SN-854104, CC BY-NC-SA.
+zip MD5 05642784815756ffc9800fef5edb7e71. Files used: cods.txt, WeekDict.txt.
+Cross-check only (no licence, not redistributed): chnm/bom
+2025-07-23-Laxton-weeklybills-causes.csv (1701-1752).
+1625 control: annual totals from the General Bills as printed in Graunt (1662) / Marshall (1832),
+public domain, transcribed by hand for 1604-1660 into data/derived/graunt_annual.csv with page refs.
+
+UNITS
+Bill year = the second year of WeekDict.yeartext (annual sets run mid-December to mid-December).
+This avoids the 1752 Julian-to-Gregorian switch. A bill year is used only if at least 40 weeks
+have cause data (codmissing false). Missing weeks are not imputed.
+
+CAUSE GROUPS
+Exactly as in freeze/groups.json (exact codspellcorrex labels). Main groups and credited fixes:
+
+  group            credited intervention (reference year; window)          role
+  smallpox         variolation 1721; Suttonian/mass inoculation 1763;       main
+                   vaccination 1798 (Jenner's Inquiry; London spread 1799-1800)
+  fever            London House of Recovery (fever hospital) 1802           main
+  dropsy           digitalis, Withering 1785                                main
+  childbed         lying-in hospitals 1749 (window 1739-1752)               main
+  ague             cinchona bark popularised (Talbor) 1672                  main, likely underpowered
+  scurvy           Lind 1753                                                main, likely underpowered
+  infant           none (convulsions, teeth, chrisoms, infants, thrush,     no-fix comparator
+                   overlaid)
+  convulsions_only none                                                     no-fix comparator
+  consumption      none before 1845                                         no-fix comparator
+  flux             none (griping in the guts and relatives)                 no-fix comparator
+  measles          none                                                     no-fix comparator
+  whooping_cough   none                                                     no-fix comparator
+  rickets          none                                                     no-fix comparator
+  plague           none (quarantine existed throughout)                     CONTROL
+  aged             n/a                                                      demographic comparator
+
+"Underpowered" is decided by a frozen rule: if the median annual count over usable years is
+below 20, the group is reported descriptively and gets NO before/after verdict.
+
+DENOMINATORS
+Primary measure: share_t = deaths_g,t / nonplague_t, where nonplague_t = sum of ALL cause counts
+in bill year t minus plague-group counts (so 1665-66 do not deflate every other cause).
+Secondary (descriptive only, no verdicts): per-head rate for 1664-1800 using London population
+anchors interpolated log-linearly: 1650 400,000; 1700 575,000; 1750 675,000; 1801 900,000
+(Wrigley 1967 / Finlay & Shearer 1986 order of magnitude). Not computed after 1800 because the
+Bills' parish coverage falls behind the city and returns lapse from 1819.
+Both raw annual counts and shares are published.
+
+CHANGE-POINT METHOD (identical for every group, controls included)
+y_t = log((deaths_g,t + 0.5) / nonplague_t), usable bill years only.
+Model: continuous piecewise-linear trend (hinge basis) with k knots, k in {0,1,2,3}.
+Knots on integer years, at least 15 years apart, at least 10 years from either end of the
+group's series. Fit by OLS over an exhaustive knot grid; choose k by BIC.
+Decline onset tau = the earliest knot (or the series start if k=0) such that
+  (a) every fitted segment slope after tau is negative, and
+  (b) the fitted value at the series end is at least log(1.5) below the fitted value at tau
+      (a fall of a third or more in share).
+If no knot satisfies (a) and (b): onset = NONE (no sustained decline).
+A group's series runs from its first to last usable bill year in which any of its labels is
+present in the cause list (plague: 1644-1679 + zeros until 1700, so its fall is visible).
+Uncertainty: moving-block bootstrap of residuals around the selected fit, block length 8 years,
+1000 replicates, k re-selected by BIC in each replicate. Report the median onset, the 90%
+interval (5th-95th percentile among replicates with an onset) and the share of NONE replicates.
+Random seed 20261212.
+
+VERDICT RULE per main group, against each reference year R:
+  BEFORE  if the 90% interval ends before R
+  AFTER   if the 90% interval starts after R
+  AT      if R lies inside the 90% interval
+  NONE    if the point estimate is NONE or more than 50% of replicates are NONE
+For the childbed window (1739-1752): BEFORE if the interval ends before 1739, AFTER if it starts
+after 1752, otherwise AT.
+
+ARTEFACT RULE
+Known recording changes: 1701 (Flox and Smallpox label ends), 1727 (Chrisoms ends),
+1747 (Griping in the Guts becomes Gripes), 1754 (Infants ends), 1819-1820 (new label set:
+Aged/Old Age and Debility, Teeth/Teething, Fever Typhus, Dropsy of the Brain), 1832 (new nosology).
+Any onset point estimate within +-2 years of one of these years is flagged ARTEFACT-SUSPECT and
+reported, but it is not counted as a real decline unless the onset survives re-fitting with
+the 5 years either side of that recording change dropped.
+
+CONTROLS (must pass, or results are reported as failed-validation)
+C1 Plague, weekly data: the plague group's onset must fall in 1664-1668.
+C2 Plague, all-cause: robust z of annual total burials against a centred 21-year running median
+   (MAD scale). 1665 must be the single largest z in 1644-1845.
+C3 Plague 1625, annual General Bills 1604-1660 (Graunt/Marshall): the same robust z must make
+   1625 and 1603 the two largest years in that series (1603 only if it is in the source range;
+   otherwise 1625 must be the largest).
+C4 Relabelling, positive: each of the 4 single labels in groups.json _artefact_single_labels
+   (Aged, Chrisoms, Griping in the Guts, Flox and Smallpox), run through the same method with zeros
+   after its last year, must give a knot within +-3 years of its label end. Pass if >= 3 of 4.
+C5 Relabelling, negative: the corresponding merged groups (aged, chrisoms_infants,
+   griping_gripes, smallpox) must NOT have an onset within +-3 years of that label end.
+   Pass if >= 3 of 4.
+C6 Cross-source: for 1701-1752, weekly counts for smallpox, fever, consumption and convulsions in
+   UKDS vs chnm/bom Laxton must be identical in >= 90% of matched weeks (identical or within +-1 in
+   >= 97%). This is a transcription check, not a requirement for the result.
+
+PREDICTIONS (my priors, frozen; the scoring is reported whatever the outcome)
+P1 smallpox: onset AFTER 1721 and AFTER 1763; AT 1798 or within 1790-1815.        p=0.65
+P2 fever: onset BEFORE 1802.                                                       p=0.70
+P3 dropsy: NONE, or onset BEFORE 1785 (digitalis did not start the decline).       p=0.60
+P4 childbed: onset AT the 1739-1752 window.                                        p=0.40
+P5 infant group: onset in 1740-1790, with no fix in range.                         p=0.60
+P6 consumption: NONE before 1845.                                                  p=0.70
+P7 flux: onset before 1750, and partly ARTEFACT-SUSPECT around 1747.               p=0.55
+P8 ague and scurvy: underpowered by the frozen rule (no verdict).                  p=0.75
+P9 Across the main groups that get a verdict, most onsets are BEFORE or NONE rather than AFTER
+   their credited fix (the McKeown-type pattern).                                  p=0.60
+
+OUTPUT
+results/onsets.csv (group, k, knots, onset, 90% CI, NONE share, verdict per reference year,
+artefact flag), results/controls.json, results/annual_series.csv (counts and shares, CC BY-NC-SA),
+a timeline figure (one row per cause: shaded onset interval and intervention markers), and
+README with everything above. No result is presented as "caused by" anything: timing only.
+
+SENSITIVITY (reported, never used to pick the headline)
+S1 knots at least 10 instead of 15 years apart.
+S2 denominator = all burials including plague.
+S3 decline threshold log(1.25) instead of log(1.5).
+S4 window restricted to 1670-1829 (the near-complete years).

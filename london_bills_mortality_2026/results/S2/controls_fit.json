@@ -1,0 +1,106 @@
+{
+ "C1": {
+  "plague_onset": null,
+  "ci": [
+   1647.0,
+   1657.0
+  ],
+  "pass_": false
+ },
+ "C4": {
+  "detail": {
+   "Aged": [
+    [
+     1813.0,
+     1828.0
+    ],
+    false
+   ],
+   "Chrisoms": [
+    [
+     1703.0,
+     1719.0,
+     1734.0
+    ],
+    false
+   ],
+   "Griping in the Guts": [
+    [
+     1671.0,
+     1739.0,
+     1754.0
+    ],
+    false
+   ],
+   "Flox and Smallpox": [
+    [
+     1657.0,
+     1694.0,
+     1709.0
+    ],
+    false
+   ]
+  },
+  "pass_": false
+ },
+ "C5": {
+  "detail": {
+   "aged": [
+    null,
+    true
+   ],
+   "chrisoms_infants": [
+    null,
+    true
+   ],
+   "griping_gripes": [
+    null,
+    true
+   ],
+   "smallpox": [
+    1794.0,
+    true
+   ]
+  },
+  "merged_fits": {
+   "aged": {
+    "k": 3,
+    "knots": [
+     1665.0,
+     1716.0,
+     1781.0
+    ],
+    "onset": null,
+    "label_end": 1819
+   },
+   "chrisoms_infants": {
+    "k": 2,
+    "knots": [
+     1721.0,
+     1736.0
+    ],
+    "onset": null,
+    "label_end": 1727
+   },
+   "griping_gripes": {
+    "k": 3,
+    "knots": [
+     1672.0,
+     1776.0,
+     1791.0
+    ],
+    "onset": null,
+    "label_end": 1747
+   },
+   "smallpox": {
+    "k": 1,
+    "knots": [
+     1794.0
+    ],
+    "onset": 1794.0,
+    "label_end": 1701
+   }
+  },
+  "pass_": true
+ }
+}

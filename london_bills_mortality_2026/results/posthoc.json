@@ -1,0 +1,55 @@
+{
+ "note": "POST-HOC, not pre-registered; not used for verdicts",
+ "PH1_broad_dropsy": {
+  "k": 3,
+  "knots": [
+   1686.0,
+   1807.0,
+   1830.0
+  ],
+  "onset": 1830.0,
+  "ci": [
+   1827.0,
+   1832.0
+  ],
+  "none_share": 0.0
+ },
+ "PH2_C4_knot_midpoints": {
+  "Aged": {
+   "knots": [
+    1813.0,
+    1828.0
+   ],
+   "label_end": 1819,
+   "nearest_pair_midpoint": 1820.5
+  },
+  "Chrisoms": {
+   "knots": [
+    1703.0,
+    1718.0,
+    1733.0
+   ],
+   "label_end": 1727,
+   "nearest_pair_midpoint": 1725.5
+  },
+  "Griping in the Guts": {
+   "knots": [
+    1670.0,
+    1739.0,
+    1754.0
+   ],
+   "label_end": 1747,
+   "nearest_pair_midpoint": 1746.5
+  },
+  "Flox and Smallpox": {
+   "knots": [
+    1657.0,
+    1694.0,
+    1709.0
+   ],
+   "label_end": 1701,
+   "nearest_pair_midpoint": 1701.5
+  }
+ },
+ "PH3": "results/per_head_1664_1800.csv (descriptive)"
+}

@@ -1,0 +1,335 @@
+[
+ {
+  "k": 1,
+  "knots": [
+   1685.0
+  ],
+  "onset": null,
+  "ci5": 1647.0,
+  "ci95": 1657.0,
+  "boot_median": 1647.0,
+  "none_share": 0.515,
+  "n_years": 40,
+  "t0": 1647.0,
+  "t1": 1700.0,
+  "group": "plague",
+  "median_annual_count": 0.0,
+  "underpowered": true,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 1,
+  "knots": [
+   1794.0
+  ],
+  "onset": 1794.0,
+  "ci5": 1787.0,
+  "ci95": 1800.0,
+  "boot_median": 1794.0,
+  "none_share": 0.015000000000000013,
+  "n_years": 180,
+  "t0": 1647.0,
+  "t1": 1845.0,
+  "group": "smallpox",
+  "median_annual_count": 1416.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {
+   "variolation_1721": "AFTER",
+   "mass_inoculation_1763": "AFTER",
+   "vaccination_1798": "AT"
+  }
+ },
+ {
+  "k": 3,
+  "knots": [
+   1667.0,
+   1686.0,
+   1790.0
+  ],
+  "onset": 1790.0,
+  "ci5": 1780.0,
+  "ci95": 1794.0,
+  "boot_median": 1789.0,
+  "none_share": 0.0,
+  "n_years": 180,
+  "t0": 1647.0,
+  "t1": 1845.0,
+  "group": "fever",
+  "median_annual_count": 2670.0,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {
+   "fever_hospital_1802": "BEFORE"
+  }
+ },
+ {
+  "k": 3,
+  "knots": [
+   1657.0,
+   1683.0,
+   1830.0
+  ],
+  "onset": 1830.0,
+  "ci5": 1827.0,
+  "ci95": 1833.0,
+  "boot_median": 1830.0,
+  "none_share": 0.0,
+  "n_years": 180,
+  "t0": 1647.0,
+  "t1": 1845.0,
+  "group": "dropsy",
+  "median_annual_count": 867.0,
+  "underpowered": false,
+  "artefact_suspect": 1832,
+  "artefact_refit_onset": 1822.0,
+  "verdicts": {
+   "digitalis_1785": "AFTER"
+  }
+ },
+ {
+  "k": 2,
+  "knots": [
+   1746.0,
+   1834.0
+  ],
+  "onset": 1834.0,
+  "ci5": 1827.95,
+  "ci95": 1835.0,
+  "boot_median": 1834.0,
+  "none_share": 0.0,
+  "n_years": 180,
+  "t0": 1647.0,
+  "t1": 1845.0,
+  "group": "childbed",
+  "median_annual_count": 218.0,
+  "underpowered": false,
+  "artefact_suspect": 1832,
+  "artefact_refit_onset": 1824.0,
+  "verdicts": {
+   "lying_in_1739_1752": "AFTER"
+  }
+ },
+ {
+  "k": 1,
+  "knots": [
+   1691.0
+  ],
+  "onset": null,
+  "ci5": 1647.0,
+  "ci95": 1807.0,
+  "boot_median": 1647.0,
+  "none_share": 0.6950000000000001,
+  "n_years": 180,
+  "t0": 1647.0,
+  "t1": 1845.0,
+  "group": "ague",
+  "median_annual_count": 5.0,
+  "underpowered": true,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {
+   "cinchona_1672": "UNDERPOWERED"
+  }
+ },
+ {
+  "k": 3,
+  "knots": [
+   1690.0,
+   1716.0,
+   1784.0
+  ],
+  "onset": 1784.0,
+  "ci5": 1774.6,
+  "ci95": 1804.2,
+  "boot_median": 1787.0,
+  "none_share": 0.43500000000000005,
+  "n_years": 158,
+  "t0": 1647.0,
+  "t1": 1818.0,
+  "group": "scurvy",
+  "median_annual_count": 4.0,
+  "underpowered": true,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {
+   "lind_1753": "UNDERPOWERED"
+  }
+ },
+ {
+  "k": 3,
+  "knots": [
+   1665.0,
+   1713.0,
+   1812.0
+  ],
+  "onset": 1713.0,
+  "ci5": 1709.0,
+  "ci95": 1716.0,
+  "boot_median": 1713.0,
+  "none_share": 0.0,
+  "n_years": 180,
+  "t0": 1647.0,
+  "t1": 1845.0,
+  "group": "infant",
+  "median_annual_count": 5628.0,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 3,
+  "knots": [
+   1703.0,
+   1777.0,
+   1816.0
+  ],
+  "onset": 1777.0,
+  "ci5": 1764.0,
+  "ci95": 1807.0,
+  "boot_median": 1778.0,
+  "none_share": 0.0,
+  "n_years": 180,
+  "t0": 1647.0,
+  "t1": 1845.0,
+  "group": "convulsions_only",
+  "median_annual_count": 4536.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 3,
+  "knots": [
+   1718.0,
+   1791.0,
+   1828.0
+  ],
+  "onset": 1828.0,
+  "ci5": 1790.0,
+  "ci95": 1831.0,
+  "boot_median": 1824.0,
+  "none_share": 0.0,
+  "n_years": 180,
+  "t0": 1647.0,
+  "t1": 1845.0,
+  "group": "consumption",
+  "median_annual_count": 4048.0,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 3,
+  "knots": [
+   1673.0,
+   1799.0,
+   1814.0
+  ],
+  "onset": 1814.0,
+  "ci5": 1673.0,
+  "ci95": 1817.0,
+  "boot_median": 1814.0,
+  "none_share": 0.0,
+  "n_years": 170,
+  "t0": 1647.0,
+  "t1": 1830.0,
+  "group": "flux",
+  "median_annual_count": 169.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 0,
+  "knots": [],
+  "onset": null,
+  "ci5": 1802.0,
+  "ci95": 1802.0,
+  "boot_median": 1802.0,
+  "none_share": 0.995,
+  "n_years": 180,
+  "t0": 1647.0,
+  "t1": 1845.0,
+  "group": "measles",
+  "median_annual_count": 154.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ },
+ {
+  "k": 3,
+  "knots": [
+   1704.0,
+   1736.0,
+   1821.0
+  ],
+  "onset": 1821.0,
+  "ci5": 1812.8,
+  "ci95": 1829.0,
+  "boot_median": 1821.0,
+  "none_share": 0.0050000000000000044,
+  "n_years": 167,
+  "t0": 1674.0,
+  "t1": 1845.0,
+  "group": "whooping_cough",
+  "median_annual_count": 174.0,
+  "underpowered": false,
+  "artefact_suspect": 1819,
+  "artefact_refit_onset": 1822.0,
+  "verdicts": {}
+ },
+ {
+  "k": 3,
+  "knots": [
+   1701.0,
+   1768.0,
+   1783.0
+  ],
+  "onset": 1701.0,
+  "ci5": 1647.0,
+  "ci95": 1705.0,
+  "boot_median": 1696.0,
+  "none_share": 0.265,
+  "n_years": 151,
+  "t0": 1647.0,
+  "t1": 1811.0,
+  "group": "rickets",
+  "median_annual_count": 73.0,
+  "underpowered": false,
+  "artefact_suspect": 1701,
+  "artefact_refit_onset": 1647.0,
+  "verdicts": {}
+ },
+ {
+  "k": 3,
+  "knots": [
+   1665.0,
+   1716.0,
+   1781.0
+  ],
+  "onset": null,
+  "ci5": null,
+  "ci95": null,
+  "boot_median": null,
+  "none_share": 1.0,
+  "n_years": 180,
+  "t0": 1647.0,
+  "t1": 1845.0,
+  "group": "aged",
+  "median_annual_count": 1506.5,
+  "underpowered": false,
+  "artefact_suspect": null,
+  "artefact_refit_onset": null,
+  "verdicts": {}
+ }
+]
